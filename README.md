@@ -8,13 +8,13 @@ A structured learning roadmap covering **CSS from Basic to Advanced**. This repo
 To build a strong foundation in CSS, understand how web styling works, and develop the skills needed to create modern, responsive, and visually appealing websites.
 
 ## 📚 Learning Roadmap
-
+## 4 Topic Everyday
 ### 🟢 Basic
 
-- [ ] Linking CSS (Inline, Internal, External)
-- [ ] CSS Syntax & Comments
-- [ ] Basic Selectors (Universal, Element, Class, ID)
-- [ ] Grouping & Descendant Selectors
+- [x] Linking CSS (Inline, Internal, External)
+- [x] CSS Syntax & Comments
+- [x] Basic Selectors (Universal, Element, Class, ID)
+- [x] Grouping & Descendant Selectors
 - [ ] Colors (Named, HEX, RGB, RGBA, HSL, HSLA)
 - [ ] Backgrounds
 - [ ] Borders
